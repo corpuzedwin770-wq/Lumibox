@@ -1,0 +1,5 @@
+{
+  "name": "Lumibox",
+  "description": "A psychedelic 3D Halloween colored cube explorer with virtual thumbstick controls, ported from Python to React.",
+  "requestFramePermissions": []
+}
